@@ -1,0 +1,16 @@
+[package]
+name = "s2-evse"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.86.0"
+description = "An S2 resource manager for an EVSE, without I/O"
+license = "MIT"
+
+[lib]
+name = "s2_evse"
+
+[dependencies]
+chrono = "0.4"
+# The official S2 types; without WebSocket and avahi, which a transport brings
+s2energy = { version = "0.3", default-features = false }
+serde_json = "1"
